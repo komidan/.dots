@@ -76,6 +76,8 @@ alias gc='git commit'
 alias gs='git status'
 alias gd='git diff'
 alias gr='git restore --staged'
+alias gf='git fetch'
+alias gp='git pull'
 
 # =============================================================================
 # Environment Variables
