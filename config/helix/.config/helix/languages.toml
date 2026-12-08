@@ -8,6 +8,7 @@ only = [
   "python",
   "lua",
   "css",
+  "odin",
 
   # Data Files
   "toml",
@@ -42,6 +43,11 @@ text-width = 80
 name = "python"
 indent = { unit = "  ", tab-width = 2 }
 file-types = [ "py" ]
+
+[[language]]
+name = "odin"
+indent = { unit = "  ", tab-width = 2 }
+file-types = [ "odin" ]
 
 # Data Languages
 
