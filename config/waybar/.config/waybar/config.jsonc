@@ -51,11 +51,18 @@
       "tooltip": false
     },
     "bluetooth": {
-      "format": "DEFAULT",
+      "format": "󰂯",
       "format-disabled": "󰂲",
+      "format-off": "󰂲",
       "format-on": "󰂯",
-      "format-off": "OFF",
-      "format-no-controller": "NO CON",
+      "format-connected": "󰂱",
+
+      "tooltip": true,
+      "tooltip-format": "{controller_alias}\n{num_connections} connected",
+      "tooltip-format-connected": "{controller_alias}\n{num_connections} connected\n\n{device_enumerate}",
+      "tooltip-format-enumerate-connected": "󰂱  {device_alias}",
+      "tooltip-format-enumerate-connected-battery": "󰂱  {device_alias} ({device_battery_percentage}%)",
+
       "on-click": "blueman-manager"
     },
     "network": {
